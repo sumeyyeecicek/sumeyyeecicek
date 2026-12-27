@@ -1,6 +1,6 @@
 ### Merhaba, ben Sümeyya ÇİÇEK 👋
 
-Erzurum'da Bilgisayar Mühendisliği öğrencisiyim (İstanbul / Erzurum). **Otonom sistemler, yapay zeka destekli karar mekanizmaları ve mobil uygulamalar** üzerine çalışıyor; sahada gerçek karşılığı olan, yüksek güvenilirlikli yazılımlar geliştirmeye odaklanıyorum.
+Erzurum'da Bilgisayar Mühendisliği öğrencisiyim. **Otonom sistemler, yapay zeka destekli karar mekanizmaları ve mobil uygulamalar** üzerine çalışıyor; sahada gerçek karşılığı olan, yüksek güvenilirlikli yazılımlar geliştirmeye odaklanıyorum.
 
 Aynı zamanda **TEKNOFEST** bünyesinde insansız deniz ve hava savunma sistemleri üzerine çalışan takımlarda aktif yazılım ve liderlik rolleri üstleniyor, **T3 Vakfı** çatısı altında teknoloji eğitimlerine mentorluk desteği veriyorum.
 
